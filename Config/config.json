@@ -1,0 +1,35 @@
+{
+  "carpetasPortables": [
+    "C:\\Tools",
+    "C:\\Portables",
+    "C:\\Apps",
+    "%USERPROFILE%\\Desktop"
+  ],
+  "excluirExe": [
+    "unins",
+    "uninstall",
+    "setup",
+    "update",
+    "crash",
+    "redist",
+    "helper"
+  ],
+  "carpetasUsuario": [
+    "Desktop",
+    "Documents",
+    "Downloads",
+    "Pictures",
+    "Videos",
+    "Music"
+  ],
+  "archivosUsuario": [
+    ".gitconfig"
+  ],
+  "excluirDirsUsuario": [
+    "node_modules"
+  ],
+  "excluirArchivosUsuario": [
+    "Thumbs.db",
+    "desktop.ini"
+  ]
+}
