@@ -1,0 +1,48 @@
+{
+  "apps": [
+    {
+      "nombre": "Google Chrome",
+      "proceso": "chrome",
+      "aviso": "Las contrasenas y cookies guardadas NO se pueden descifrar tras formatear (estan atadas al usuario de Windows). Marcadores, extensiones y ajustes si viajan. Para las contrasenas usa la sincronizacion de Google o exportalas a CSV antes.",
+      "rutas": [
+        {
+          "etiqueta": "User Data",
+          "origen": "%LOCALAPPDATA%\\Google\\Chrome\\User Data",
+          "excluirDirs": ["Cache", "Code Cache", "GPUCache", "GrShaderCache", "GraphiteDawnCache", "ShaderCache", "DawnCache", "Crashpad", "CacheStorage", "component_crx_cache", "extensions_crx_cache"],
+          "excluirArchivos": ["Singleton*", "*.tmp"]
+        }
+      ]
+    },
+    {
+      "nombre": "Brave",
+      "proceso": "brave",
+      "aviso": "Mismas limitaciones que Chrome con contrasenas y cookies.",
+      "rutas": [
+        {
+          "etiqueta": "User Data",
+          "origen": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data",
+          "excluirDirs": ["Cache", "Code Cache", "GPUCache", "GrShaderCache", "GraphiteDawnCache", "ShaderCache", "DawnCache", "Crashpad", "CacheStorage", "component_crx_cache", "extensions_crx_cache"],
+          "excluirArchivos": ["Singleton*", "*.tmp"]
+        }
+      ]
+    },
+    {
+      "nombre": "OBS Studio",
+      "proceso": "obs64",
+      "aviso": "Los plugins instalados en Program Files\\obs-studio NO se copian aca: se reinstalan con su instalador (ver Inventario, Tipo = Plugin OBS). Instala OBS y los plugins ANTES de restaurar esta config.",
+      "rutas": [
+        {
+          "etiqueta": "obs-studio",
+          "origen": "%APPDATA%\\obs-studio",
+          "excluirDirs": ["logs", "crashes", "profiler_data"]
+        }
+      ]
+    },
+    {
+      "nombre": "DaVinci Resolve",
+      "proceso": "Resolve",
+      "aviso": "Los proyectos viven en la base de datos de Resolve, no en carpetas comunes. Exporta lo importante desde el Project Manager (clic derecho > Exportar archivo de proyecto, .drp) o haz un backup de la base antes de formatear. Aca no se copia nada.",
+      "rutas": []
+    }
+  ]
+}
